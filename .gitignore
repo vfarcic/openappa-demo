@@ -40,3 +40,6 @@ __pycache__/
 # differ per worktree. Never belonged in the repo; committed by accident in an
 # agent's `git add -A` after a `devbox run`, which is what prompted this entry.
 .devbox/
+
+# Local secrets. Every contributor has their own.
+.env
